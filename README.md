@@ -1,8 +1,8 @@
-<img src="./header.svg" alt="Wiktor Wójcik: data science, Bayesian statistics and quantitative finance" width="100%">
+<img src="./header.svg" alt="Wiktor Wójcik: machine learning, data science and statistics" width="100%">
 
 Master's student in **Computer Science and Econometrics** at the AGH University of Krakow (2025–2027). I work mainly in **R** and **Python**, on statistical modelling, machine learning and financial data.
 
-🔎 **Looking for:** internship as a Machine learning intern, Data Analyst, from February 2027, Kraków, hybrid or remote
+🔎 **Looking for:** a Machine Learning or Data Analyst internship, from February 2027, in Kraków, hybrid or remote
 
 📫 **Contact:** [LinkedIn](https://www.linkedin.com/in/wiktor-wojcik-agh/) · [e-mail](mailto:wwojcik13712@gmail.com)
 
