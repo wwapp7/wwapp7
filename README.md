@@ -4,7 +4,7 @@ Master's student in **Computer Science and Econometrics** at the AGH University 
 
 🔎 **Looking for:** internship as a Machine learning intern, Data Analyst, from February 2027, Kraków, hybrid or remote
 
-📫 **Contact:** [LinkedIn](https://www.linkedin.com/in/wiktor-w%C3%B3jcik-168711458/) · [e-mail](mailto:wwojcik13712@gmail.com)
+📫 **Contact:** [LinkedIn](https://www.linkedin.com/in/wiktor-wojcik-agh/) · [e-mail](mailto:wwojcik13712@gmail.com)
 
 ## Selected projects
 
