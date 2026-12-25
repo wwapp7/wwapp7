@@ -8,12 +8,12 @@ Master's student in **Computer Science and Econometrics** at the AGH University 
 
 ## Selected projects
 
-| Project | In short | My part |
-|---|---|---|
-| 📈 **[From CAPM to Fama-French](https://github.com/wwapp7/Graduate-projects/tree/main/Multivariate%20analysis/Projekt%20-%20CAPM%20i%20Fama-French)**<br>Python | S&P 500 backtest for 2013–2025 with historical index membership and transaction costs. The best portfolio earned 15.6% a year against 14.4% for SPY, but the difference is not statistically significant. | All of the code<br>(team of 3) |
-| 🎲 **[Gibbs sampler from scratch](https://github.com/wwapp7/Graduate-projects/tree/main/Bayesian%20methods/Projekt%203%20-%20Probnik%20Gibbsa)**<br>R | Bayesian regression of unemployment in Polish counties, with normal and Student's t errors, compared with least squares. | Most of the code, including the sampler<br>(team of 4) |
-| ⚽ **[Predicting home wins in La Liga](https://github.com/wwapp7/Graduate-projects/tree/main/Machine%20learning/Projekt%20zaliczeniowy%20-%20Predykcja%20wygranej%20gospodarzy%20w%20La%20Liga)**<br>R | Four classifiers validated season by season and explained with SHAP. The best accuracy is 65%, against 56% for a naive baseline. | Everything except the descriptions of results<br>(team of 2) |
-| 💶 **[Market risk of EUR/PLN](https://github.com/wwapp7/Undergraduate-projects/tree/main/Quantitative%20measures%20of%20market%20risk/Projekt%20zaliczeniowy)**<br>R | 99% Value at Risk and Expected Shortfall with three methods, checked with Kupiec and Christoffersen backtests. | Solo project |
+| Project | Language | In short | My part |
+|---|---|---|---|
+| ⚽ **[Predicting home wins in La Liga](https://github.com/wwapp7/Graduate-projects/tree/main/Machine%20learning/Projekt%20zaliczeniowy%20-%20Predykcja%20wygranej%20gospodarzy%20w%20La%20Liga)** | R | Four classifiers validated season by season and explained with SHAP. The best accuracy is 65%, against 56% for a naive baseline. | Everything except the descriptions of results (team of 2) |
+| 🛒 **[Customer segmentation](https://github.com/wwapp7/Graduate-projects/tree/main/Data%20mining%20in%20business/Projekt%202%20-%20Segmentacja)** | R | 600 households grouped by purchase behaviour. Four clustering methods compared after CLR transformation and PCA, with k-means giving the best separated segments. | All of the code and methodological decisions (team of 2) |
+| 📈 **[From CAPM to Fama-French](https://github.com/wwapp7/Graduate-projects/tree/main/Multivariate%20analysis/Projekt%20-%20CAPM%20i%20Fama-French)** | Python | S&P 500 backtest for 2013–2025 with historical index membership and transaction costs. The best portfolio earned 15.6% a year against 14.4% for SPY, but the difference is not statistically significant. | All of the code (team of 3) |
+| 🎲 **[Gibbs sampler from scratch](https://github.com/wwapp7/Graduate-projects/tree/main/Bayesian%20methods/Projekt%203%20-%20Probnik%20Gibbsa)** | R | Bayesian regression of unemployment in Polish counties, with normal and Student's t errors, compared with least squares. | Most of the code, including the sampler (team of 4) |
 
 **▶ Try it live:** [Football data app](https://football-data-analysis-project.streamlit.app/) (Streamlit) · [Stock clustering app](https://01a284e9-f185-573f-14c7-15a8b26396ce.share.connect.posit.cloud) (Shiny)
 
