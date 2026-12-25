@@ -34,4 +34,4 @@ Master's student in **Computer Science and Econometrics** at the AGH University 
 ![Time Series](https://raw.githubusercontent.com/wwapp7/Graduate-projects/main/.github/badges/time-series.svg)
 ![Backtesting](https://raw.githubusercontent.com/wwapp7/Graduate-projects/main/.github/badges/backtesting.svg)
 
-🗣️ Polish native · English C1
+🗣️ Polish (native) · English (C1)
